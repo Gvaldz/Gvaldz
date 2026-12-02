@@ -1,4 +1,3 @@
-## Hi there 👋
 <div align="center">
   <img src="./cats.png" alt="Banner de Gloria" width="100%" style="border-radius: 12px;" />
 </div>
